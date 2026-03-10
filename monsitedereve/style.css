@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #8383D6;
+}
+
+/* Menu en haut de la page */
+nav {
+    background-color: #6f6fc4;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #000000;
+    font-weight: bold;
+}
+
+/* liens visités */
+nav a:visited {
+    color: #78787D;
+}
+
+/* liens survolés */
+nav a:hover {
+    color: #FF2D00;
+}
+
+/* Contenu */
+main {
+    padding: 20px;
+    text-align: center;
+}
+
+img {
+    width: 300px;
+    margin: 10px;
+}
+
+video, iframe {
+    margin: 15px;
+}
